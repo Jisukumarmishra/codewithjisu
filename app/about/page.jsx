@@ -1,14 +1,7 @@
 "use client";
+import Typewriter from "typewriter-effect";
 
 export default function AboutPage() {
-  const currentFocus = [
-    "Full-stack web development",
-    "Data Structures & Algorithms",
-    "Open Source Contribution",
-    "Building and deploying real-world projects",
-    "Improving problem-solving and software engineering skills",
-  ];
-
   const technicalSkills = [
     "Java",
     "JavaScript",
@@ -23,7 +16,6 @@ export default function AboutPage() {
     "Material-UI",
     "Node.js",
     "Express.js",
-    // "Spring Boot",
     "CS-fundamental",
     "System Design",
     "MongoDB",
@@ -47,7 +39,6 @@ export default function AboutPage() {
   ];
 
   return (
-    // 1. POORA COMPONENT UPAR KARNE KE LIYE: marginTop aur paddingTop adjust kiya hai
     <section
       id="about"
       className="contribution-section"
@@ -62,7 +53,7 @@ export default function AboutPage() {
           className="contribution-content fade-in-up"
           style={{ animationDelay: "0.1s" }}
         >
-          {/* Main About Card (Flexbox for Text + Image) */}
+          {/* Main About Card - Accent Bar + Square Photo */}
           <div
             className="contribution-card"
             style={{
@@ -72,206 +63,115 @@ export default function AboutPage() {
               alignItems: "center",
               background:
                 "linear-gradient(145deg, rgba(30, 41, 59, 0.4) 0%, rgba(15, 23, 42, 0.4) 100%)",
-              border: "1px solid rgba(255, 255, 255, 0.05)",
-              borderRadius: "16px",
+              border: "1px solid rgba(255, 255, 255, 0.07)",
+              borderRadius: "20px",
               padding: "2.5rem",
-              boxShadow: "0 10px 30px -10px rgba(0, 0, 0, 0.5)",
-              backdropFilter: "blur(10px)",
+              backdropFilter: "blur(12px)",
             }}
           >
-            {/* Left Side: Text Content */}
-            <div style={{ flex: "1 1 500px" }}>
-              <p
-                className="hero-desc"
+            <div
+              style={{
+                flex: "1 1 460px",
+                borderLeft: "3px solid #3b82f6",
+                paddingLeft: "1.75rem",
+              }}
+            >
+              <span
                 style={{
-                  fontSize: "1.15rem",
-                  lineHeight: "1.8",
-                  color: "rgba(255, 255, 255, 0.9)",
+                  fontSize: "0.82rem",
+                  fontWeight: "600",
+                  letterSpacing: "0.14em",
+                  color: "#60a5fa",
+                  textTransform: "uppercase",
                 }}
               >
-                Hi, I'm{" "}
-                <strong style={{ color: "#ffffff", fontWeight: "600" }}>
-                  Jisu Kumar
-                </strong>
-                , a passionate developer who enjoys turning ideas into real,
-                working applications.
-              </p>
+                Jisu Kumar
+              </span>
+
+              <h3
+                style={{
+                  fontSize: "clamp(1.6rem, 3vw, 2.2rem)",
+                  fontWeight: "700",
+                  color: "#ffffff",
+                  lineHeight: "1.3",
+                  margin: "0.6rem 0 1.2rem",
+                }}
+              >
+                I build backends that
+                <span
+                  style={{
+                    color: "#3b82f6",
+                    display: "block",
+                    minHeight: "1.35em",
+                  }}
+                >
+                  <Typewriter
+                    options={{
+                      strings: [
+                        "survive the load.",
+                        "scale when needed.",
+                        "keep state consistent.",
+                      ],
+                      autoStart: true,
+                      loop: true,
+                      delay: 75,
+                      deleteSpeed: 45,
+                      pauseFor: 1800,
+                    }}
+                  />
+                </span>
+              </h3>
 
               <p
                 className="hero-desc"
                 style={{
                   fontSize: "1.1rem",
                   lineHeight: "1.8",
-                  color: "rgba(255, 255, 255, 0.7)",
-                  marginTop: "1.2rem",
+                  color: "rgba(255, 255, 255, 0.72)",
+                  margin: 0,
                 }}
               >
-                I’m currently focused on strengthening my skills in{" "}
-                <strong style={{ color: "#3b82f6", fontWeight: "500" }}>
-                  Java, Data Structures & Algorithms, MERN Stack
-                </strong>
-                , and full-stack development. I enjoy understanding how things
-                work under the hood and solving problems by breaking them down
-                into smaller, logical steps.
+                Full-stack developer and open-source contributor focused on
+                real-world problems, clean code, and building products people
+                can rely on.
               </p>
-
-              <p
-                className="hero-desc"
-                style={{
-                  fontSize: "1.1rem",
-                  lineHeight: "1.8",
-                  color: "rgba(255, 255, 255, 0.7)",
-                  marginTop: "1.2rem",
-                }}
-              >
-                Alongside DSA and development, I’m building projects to gain
-                practical experience and improve my ability to design, develop,
-                and deploy complete applications. I’m always learning,
-                experimenting with new technologies, and looking for
-                opportunities to build things that are useful, simple, and
-                impactful.
-              </p>
-
-              {/* "What I'm currently working on" Section */}
-              <div style={{ marginTop: "2.5rem" }}>
-                <h3
-                  style={{
-                    fontSize: "1.2rem",
-                    color: "#ffffff",
-                    marginBottom: "1.2rem",
-                    fontWeight: "600",
-                    display: "flex",
-                    alignItems: "center",
-                    gap: "0.6rem",
-                  }}
-                >
-                  <svg
-                    width="22"
-                    height="22"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="#3b82f6"
-                    strokeWidth="2"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                  >
-                    <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
-                  </svg>
-                  What I’m currently working on:
-                </h3>
-
-                <div
-                  style={{
-                    display: "grid",
-                    gridTemplateColumns: "repeat(auto-fit, minmax(250px, 1fr))",
-                    gap: "1rem",
-                  }}
-                >
-                  {currentFocus.map((item, idx) => (
-                    <div
-                      key={idx}
-                      style={{
-                        display: "flex",
-                        alignItems: "flex-start",
-                        gap: "0.75rem",
-                        background: "rgba(255, 255, 255, 0.03)",
-                        padding: "0.8rem 1rem",
-                        borderRadius: "12px",
-                        border: "1px solid rgba(255, 255, 255, 0.03)",
-                        transition: "all 0.3s ease",
-                        cursor: "default",
-                      }}
-                      onMouseOver={(e) => {
-                        e.currentTarget.style.background =
-                          "rgba(59, 130, 246, 0.08)";
-                        e.currentTarget.style.borderColor =
-                          "rgba(59, 130, 246, 0.3)";
-                        e.currentTarget.style.transform = "translateY(-3px)";
-                      }}
-                      onMouseOut={(e) => {
-                        e.currentTarget.style.background =
-                          "rgba(255, 255, 255, 0.03)";
-                        e.currentTarget.style.borderColor =
-                          "rgba(255, 255, 255, 0.03)";
-                        e.currentTarget.style.transform = "translateY(0)";
-                      }}
-                    >
-                      <span style={{ color: "#3b82f6", marginTop: "2px" }}>
-                        <svg
-                          width="18"
-                          height="18"
-                          viewBox="0 0 24 24"
-                          fill="none"
-                          stroke="currentColor"
-                          strokeWidth="2"
-                          strokeLinecap="round"
-                          strokeLinejoin="round"
-                        >
-                          <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
-                          <polyline points="22 4 12 14.01 9 11.01"></polyline>
-                        </svg>
-                      </span>
-                      <span
-                        style={{
-                          color: "rgba(255,255,255,0.85)",
-                          fontSize: "0.95rem",
-                          lineHeight: "1.5",
-                        }}
-                      >
-                        {item}
-                      </span>
-                    </div>
-                  ))}
-                </div>
-              </div>
             </div>
 
-            {/* Right Side: Profile Image */}
             <div
               style={{
                 flex: "0 0 auto",
                 margin: "0 auto",
-                display: "flex",
-                justifyContent: "center",
+                position: "relative",
               }}
             >
               <div
                 style={{
-                  position: "relative",
-                  // 2. PHOTO KO AUR UPAR KARNE KE LIYE
-                  transform: "translateY(-5.5rem)",
+                  position: "absolute",
+                  inset: -12,
+                  background:
+                    "linear-gradient(135deg, rgba(59,130,246,0.35), rgba(139,92,246,0.25))",
+                  filter: "blur(28px)",
+                  borderRadius: "28px",
+                  zIndex: 0,
                 }}
-              >
-                {/* Background Glow behind the image */}
-                <div
-                  style={{
-                    position: "absolute",
-                    inset: -20,
-                    background: "rgba(59, 130, 246, 0.4)",
-                    filter: "blur(40px)",
-                    borderRadius: "50%",
-                    zIndex: 0,
-                  }}
-                />
-                <img
-                  src="https://res.cloudinary.com/dgy7w5mo5/image/upload/v1787813652/WhatsApp_Image_20212.56.35_AM_sjlp4x.jpg"
-                  alt="Jisu Kumar"
-                  style={{
-                    position: "relative",
-                    zIndex: 1,
-                    width: "340px",
-                    height: "340px",
-                    borderRadius: "50%",
-                    objectFit: "cover",
-                    border: "3px solid rgba(255, 255, 255, 0.15)",
-                    boxShadow: "0 10px 30px rgba(0, 0, 0, 0.6)",
-                  }}
-                />
-              </div>
+              />
+              <img
+                src="https://res.cloudinary.com/dgy7w5mo5/image/upload/v1787813652/WhatsApp_Image_20212.56.35_AM_sjlp4x.jpg"
+                alt="Jisu Kumar"
+                style={{
+                  position: "relative",
+                  zIndex: 1,
+                  width: "260px",
+                  height: "280px",
+                  borderRadius: "22px",
+                  objectFit: "cover",
+                  border: "1px solid rgba(255, 255, 255, 0.16)",
+                }}
+              />
             </div>
           </div>
 
-          {/* New Technical Skills Section - Cloud Style */}
+          {/* Technical Skills Section */}
           <div style={{ marginTop: "4.5rem", paddingBottom: "2rem" }}>
             <h2
               className="section-title"
@@ -284,7 +184,6 @@ export default function AboutPage() {
               Technical Skills
             </h2>
 
-            {/* Tag Cloud Container */}
             <div
               style={{
                 display: "flex",
@@ -310,9 +209,7 @@ export default function AboutPage() {
                     transition:
                       "background 0.3s ease, border-color 0.3s ease, color 0.3s ease, box-shadow 0.3s ease",
                     cursor: "default",
-                    // Bina hover kiye hamesha float karega
                     animation: `autoFloat ${2.5 + (index % 4) * 0.5}s ease-in-out infinite`,
-                    // Har pill ka time alag rakha hai taaki real wave lage
                     animationDelay: `${(index % 5) * 0.3}s`,
                   }}
                 >
@@ -324,16 +221,12 @@ export default function AboutPage() {
         </div>
       </div>
 
-      {/* 3. CONTINUOUS FLOATING ANIMATION CSS */}
       <style>{`
-        /* Default floating animation without hover */
         @keyframes autoFloat {
           0% { transform: translateY(0px); }
           50% { transform: translateY(-7px); }
           100% { transform: translateY(0px); }
         }
-        
-        /* Hover pe mast blue glow effect aayega bina float roke */
         .floating-skill-pill:hover {
           background: rgba(59, 130, 246, 0.15) !important;
           color: #ffffff !important;

@@ -2,6 +2,7 @@ import "./globals.css";
 import Navbar from "@/components/Navbar";
 import ProgressBar from "@/components/ProgressBar";
 import Footer from "@/components/Footer";
+import MouseGlow from "@/components/MouseGlow";
 
 // 🔥 Step 1: ThemeProvider import kiya
 import { ThemeProvider } from "@/components/ThemeProvider";
@@ -63,6 +64,7 @@ export default function RootLayout({ children }) {
         <ThemeProvider attribute="class" defaultTheme="dark" enableSystem>
           <ProgressBar />
           <Navbar />
+          <MouseGlow />
           <main>{children}</main>
           <Footer />
         </ThemeProvider>

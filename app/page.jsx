@@ -1,6 +1,5 @@
 import HeroLeft from "@/components/HeroLeft";
-import HeroRight from "@/components/HeroRight";
-import GitHubGraph from "@/components/GitHubGraph";
+// import GitHubGraph from "@/components/GitHubGraph";
 
 export const metadata = {
   title: "Jisu Kumar |  Full Stack Developer | MERN Developer |",
@@ -26,7 +25,6 @@ export default function HomePage() {
             }}
           >
             <HeroLeft />
-            <HeroRight />
           </div>
         </div>
       </section>
@@ -34,9 +32,7 @@ export default function HomePage() {
       {/* GitHub Contribution Graph */}
       <section className="contribution-section">
         <div className="section-inner">
-          <div className="fade-in-up">
-            <GitHubGraph />
-          </div>
+          <div className="fade-in-up">{/* <GitHubGraph /> */}</div>
         </div>
       </section>
     </>
