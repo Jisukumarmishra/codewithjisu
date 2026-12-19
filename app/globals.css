@@ -14,6 +14,16 @@
   display: none;
 }
 
+html.light-mode {
+  filter: invert(0.93) hue-rotate(180deg);
+}
+
+/* Images aur videos ka color ulta na ho */
+html.light-mode img,
+html.light-mode video {
+  filter: invert(1) hue-rotate(180deg);
+}
+
 /* Hide scrollbar for IE, Edge and Firefox */
 html, body {
   -ms-overflow-style: none;  /* IE and Edge */

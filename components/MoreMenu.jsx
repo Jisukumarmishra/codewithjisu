@@ -2,7 +2,7 @@
 import { useState, useEffect, useRef } from "react";
 import Link from "next/link";
 
-export default function FloatingMenu() {
+export default function MoreMenu() {
   const [open, setOpen] = useState(false);
   const [isLight, setIsLight] = useState(false);
   const menuRef = useRef(null);
@@ -40,9 +40,10 @@ export default function FloatingMenu() {
   }
 
   return (
-    <div ref={menuRef} className="floating-menu-wrap">
+    <div ref={menuRef} className="floating-menu-wrap my-2 -mx-20">
       {/* Top-Right Chevron Trigger Button */}
       <button
+        cla
         type="button"
         onClick={() => setOpen((prev) => !prev)}
         className={`floating-trigger ${open ? "is-open" : ""}`}
@@ -157,8 +158,8 @@ export default function FloatingMenu() {
       <style jsx>{`
         .floating-menu-wrap {
           position: fixed;
-          top: 1.15rem; /* Navbar ke saath align — agar navbar ke neeche chahiye toh "5.5rem" kar dena */
-          right: 1.5rem;
+          top: 1.15rem;
+          right: 10.5rem;
           z-index: 9999;
           display: flex;
           flex-direction: column;
@@ -197,8 +198,8 @@ export default function FloatingMenu() {
         }
 
         .floating-popup {
-          min-width: 195px;
-          padding: 0.45rem;
+          min-width: 215px;
+          padding: 0.5rem;
           border-radius: 16px;
           background: rgba(18, 22, 32, 0.94);
           border: 1px solid rgba(255, 255, 255, 0.12);
@@ -206,36 +207,42 @@ export default function FloatingMenu() {
           box-shadow: 0 16px 40px rgba(0, 0, 0, 0.55);
           display: flex;
           flex-direction: column;
-          gap: 0.2rem;
+          gap: 0.25rem;
           animation: popDown 0.18s ease-out;
         }
 
-        .popup-item {
+        .floating-popup :global(.popup-item) {
           width: 100%;
           display: flex;
           align-items: center;
-          gap: 0.7rem;
-          padding: 0.65rem 0.85rem;
+          gap: 0.75rem;
+          padding: 0.65rem 0.9rem;
           border-radius: 10px;
-          font-size: 0.92rem;
+          font-size: 0.94rem;
           font-weight: 500;
           color: #e4e4e7;
           background: transparent;
           border: none;
           text-decoration: none;
+          white-space: nowrap;
           cursor: pointer;
           text-align: left;
+          box-sizing: border-box;
           transition: all 0.18s ease;
         }
 
-        .popup-item:hover {
+        .floating-popup :global(.popup-item svg) {
+          flex-shrink: 0;
+        }
+
+        .floating-popup :global(.popup-item:hover) {
           background: rgba(59, 130, 246, 0.16);
           color: #60a5fa;
         }
 
         .popup-divider {
           height: 1px;
-          margin: 0.25rem 0.4rem;
+          margin: 0.3rem 0.45rem;
           background: rgba(255, 255, 255, 0.08);
         }
 

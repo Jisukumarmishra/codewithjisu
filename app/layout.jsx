@@ -6,6 +6,7 @@ import MouseGlow from "@/components/MouseGlow";
 
 // 🔥 Step 1: ThemeProvider import kiya
 import { ThemeProvider } from "@/components/ThemeProvider";
+import MoreMenu from "@/components/MoreMenu";
 
 export const metadata = {
   title: "Jisu Kumar | Open Source Contributor | Full Stack Developer",
@@ -68,6 +69,7 @@ export default function RootLayout({ children }) {
           <main>{children}</main>
           <Footer />
         </ThemeProvider>
+        <MoreMenu />
       </body>
     </html>
   );
