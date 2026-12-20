@@ -10,7 +10,7 @@ export const metadata = {
 };
 
 // Ye data abhi hum ID ke basis par use karenge
-export const FALLBACK_PROJECTS = [
+const FALLBACK_PROJECTS = [
   {
     _id: "p1",
     title: "DevTinder – Developer Networking Platform",
