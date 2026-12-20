@@ -140,6 +140,7 @@ export default function AboutPage() {
             <div
               style={{
                 flex: "0 0 auto",
+                maxWidth: "100%",
                 margin: "0 auto",
                 position: "relative",
               }}

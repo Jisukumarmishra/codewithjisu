@@ -167,6 +167,15 @@ export default function MoreMenu() {
           gap: 0.65rem;
         }
 
+        @media (min-width: 769px) and (max-width: 1024px),
+          (min-width: 769px) and (pointer: coarse) {
+          .floating-menu-wrap {
+            /* Keep the trigger in the gutter outside the 72rem navbar. */
+            margin-right: 0;
+            right: clamp(0.75rem, 50vw - 39.5rem, 5.5rem);
+          }
+        }
+
         .floating-trigger {
           width: 42px;
           height: 42px;

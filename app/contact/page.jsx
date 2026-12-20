@@ -19,6 +19,14 @@ export default function ContactPage() {
     >
       {/* Internal CSS for Premium Hover Effects */}
       <style>{`
+        .contact-form-panel {
+          padding: 3rem;
+        }
+        @media (max-width: 445px) {
+          .contact-form-panel {
+            padding-inline: 1rem;
+          }
+        }
         .premium-card {
           background: rgba(30, 41, 59, 0.4);
           backdrop-filter: blur(10px);
@@ -105,7 +113,7 @@ export default function ContactPage() {
           className="fade-in-up"
           style={{
             display: "grid",
-            gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))",
+            gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 280px), 1fr))",
             gap: "2rem",
             marginBottom: "5rem",
             animationDelay: "0.1s",
@@ -228,13 +236,12 @@ export default function ContactPage() {
 
         {/* Form Section */}
         <div
-          className="fade-in-up"
+          className="fade-in-up contact-form-panel"
           style={{
             animationDelay: "0.2s",
             background: "rgba(30, 41, 59, 0.2)",
             border: "1px solid rgba(255, 255, 255, 0.05)",
             borderRadius: "24px",
-            padding: "3rem",
             boxShadow: "0 20px 40px rgba(0,0,0,0.2)",
           }}
         >

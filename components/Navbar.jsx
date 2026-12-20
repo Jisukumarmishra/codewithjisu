@@ -24,7 +24,15 @@ export default function Navbar() {
   // Prevent body scroll when menu open
   useEffect(() => {
     document.body.style.overflow = menuOpen ? "hidden" : "";
+    if (!menuOpen) return;
+
+    const mobile = window.matchMedia("(max-width: 768px)");
+    function closeOnRotation() {
+      if (!mobile.matches) setMenuOpen(false);
+    }
+    mobile.addEventListener("change", closeOnRotation);
     return () => {
+      mobile.removeEventListener("change", closeOnRotation);
       document.body.style.overflow = "";
     };
   }, [menuOpen]);

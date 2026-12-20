@@ -3,10 +3,6 @@
 import Link from "next/link";
 
 export default function Footer() {
-  function scrollToTop() {
-    window.scrollTo({ top: 0, behavior: "smooth" });
-  }
-
   return (
     <>
       <style>{`
@@ -47,7 +43,14 @@ export default function Footer() {
                   </svg>
                 </span>
               </Link>
-              <a href="mailto:jisukumar@gmail.com" className="footer-email">
+
+              <p className="footer-role">Full Stack Developer</p>
+            </div>
+
+            {/* Right — role + copyright */}
+
+            <div className="footer-right self-end md:translate-x-[65px]">
+              <a href="mailto:jisukumar.dev@gmail.com" className="footer-email">
                 <svg
                   viewBox="0 0 24 24"
                   width="14"
@@ -59,43 +62,11 @@ export default function Footer() {
                   <rect x="2" y="4" width="20" height="16" rx="2" />
                   <path d="M22 4L12 13 2 4" />
                 </svg>
-                jisukumar@gmail.com
+                jisukumar.dev@gmail.com
               </a>
-            </div>
-
-            {/* Right — role + copyright */}
-            <div className="footer-right">
-              <p className="footer-role">
-                MERN Developer · Full Stack Developer · Problem Solver
-              </p>
-              <p className="footer-copyright">
-                Copyright © 2026 Jisu Kumar. All rights reserved.
-              </p>
             </div>
           </div>
         </div>
-
-        {/* Scroll to top button */}
-        <button
-          className="scroll-top-btn"
-          onClick={scrollToTop}
-          aria-label="Scroll to top"
-        >
-          <svg
-            viewBox="0 0 24 24"
-            width="20"
-            height="20"
-            fill="none"
-            stroke="currentColor"
-            strokeWidth="2.5"
-          >
-            <path
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              d="M5 15l7-7 7 7"
-            />
-          </svg>
-        </button>
       </footer>
     </>
   );

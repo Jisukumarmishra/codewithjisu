@@ -150,7 +150,7 @@ export default function DSAPage() {
         <div
           style={{
             display: "grid",
-            gridTemplateColumns: "repeat(auto-fit, minmax(300px, 1fr))",
+            gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 300px), 1fr))",
             gap: "2rem",
             marginTop: "3rem",
             paddingBottom: "4rem",
