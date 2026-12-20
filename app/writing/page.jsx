@@ -30,7 +30,7 @@ export default function WritingPage() {
             }}
           >
             Things I&apos;ve learned, engineering deep dives, and notes from my
-            journey.
+            college journey.
           </p>
         </div>
 
