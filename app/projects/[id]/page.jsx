@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { FALLBACK_PROJECTS } from "../page";
+import { FALLBACK_PROJECTS } from "@/data/projects";
 
 export const revalidate = 2; // Har 5 second me naya data fetch karega
 
