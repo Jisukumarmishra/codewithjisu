@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import ProjectCard from "./ProjectCard";
-import ProjectModal from "./ProjectModal";
+import ProjectModal from "./projectModal";
 
 export default function ProjectsClient({ projects }) {
   // Ye state track karegi ki kaunsa project modal me dikhana hai
